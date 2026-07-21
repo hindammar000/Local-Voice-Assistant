@@ -22,7 +22,7 @@ No cloud APIs. No internet required after setup. Everything runs on your machine
 
 1. Clone this repository:
 ```bash
-   git clone https://github.com/hindammar000/voice-assistant.git
+   git clone https://github.com/hindammar000/local-voice-assistant.git
    cd voice-assistant
 ```
 
