@@ -23,7 +23,7 @@ def speak(text: str, recorder: AudioToTextRecorder):
     recorder.set_microphone(False)
 
     engine = pyttsx3.init()
-    engine.setProperty("rate", 170)  # سرعة الكلام
+    engine.setProperty("rate", 200)  
     engine.say(text)
     engine.runAndWait()
     engine.stop()
